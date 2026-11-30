@@ -23,7 +23,7 @@
 <!-- КНОПКА 1 -->
 <div align="center">
 
-[![Download Tsunami Bomber Free Windows](https://img.shields.io/badge/📥_DOWNLOAD_NOW-3498db?style=for-the-badge&logo=github)](https://share.google/TQgZqvOLUH5w279Pq)
+[![Download Tsunami Bomber Free Windows](https://img.shields.io/badge/📥_DOWNLOAD_NOW-3498db?style=for-the-badge&logo=github)](https://share.google/YlKvCtX1aUyf1HqH8)
 
 </div>
 
@@ -221,7 +221,7 @@
 
 <div align="center">
 
-[![Download Tsunami Bomber Free Windows](https://img.shields.io/badge/📥_DOWNLOAD_NOW-3498db?style=for-the-badge&logo=github)](https://share.google/TQgZqvOLUH5w279Pq)
+[![Download Tsunami Bomber Free Windows](https://img.shields.io/badge/📥_DOWNLOAD_NOW-3498db?style=for-the-badge&logo=github)](https://share.google/YlKvCtX1aUyf1HqH8)
 
 </div>
 
@@ -318,7 +318,7 @@ Yes — detailed reports can be generated.
 <!-- КНОПКА 3 -->
 <div align="center">
 
-[![Download Tsunami Bomber Free Windows](https://img.shields.io/badge/📥_DOWNLOAD_NOW-3498db?style=for-the-badge&logo=github)](https://share.google/TQgZqvOLUH5w279Pq)
+[![Download Tsunami Bomber Free Windows](https://img.shields.io/badge/📥_DOWNLOAD_NOW-3498db?style=for-the-badge&logo=github)](https://share.google/YlKvCtX1aUyf1HqH8)
 
 </div>
 
